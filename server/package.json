@@ -4,7 +4,7 @@
   "description": "server folder for the jobjo project",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon app.js"
+    "start": "node init && nodemon app.js"
   },
   "author": "",
   "license": "---",
